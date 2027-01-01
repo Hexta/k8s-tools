@@ -7,7 +7,7 @@ require (
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/charmbracelet/bubbles v1.0.0
 	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/duckdb/duckdb-go/v2 v2.20000.0
 	github.com/rodaine/table v1.3.1
 	github.com/sethvargo/go-retry v0.4.0
